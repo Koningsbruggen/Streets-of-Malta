@@ -1,0 +1,8 @@
+blank_issues_enabled: false
+contact_links:
+- name: Vote on existing ideas
+  url: https://github.com/Koningsbruggen/Streets-of-Malta/issues?q=is%3Aissue%20is%3Aopen%20label%3Aidea%20sort%3Areactions-%2B1-desc
+  about: Add a thumbs up to the first post of an idea you like.
+- name: See what changed
+  url: https://github.com/Koningsbruggen/Streets-of-Malta/blob/main/UPDATES.md
+  about: Check recent game updates before filing a report.

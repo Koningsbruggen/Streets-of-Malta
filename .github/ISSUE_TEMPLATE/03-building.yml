@@ -1,0 +1,38 @@
+name: Request or correct a building
+description: Suggest a place or help make an existing building recognisable.
+labels:
+- building
+- idea
+body:
+- type: markdown
+  attributes:
+    value: '**This report will be public.** Use public landmarks. Leave out personal addresses, private links, faces and number
+      plates. Only upload images you can share.'
+- type: input
+  id: town
+  attributes:
+    label: Town or area
+    placeholder: For example, Rabat near the entrance to Mdina
+  validations:
+    required: true
+- type: input
+  id: place
+  attributes:
+    label: Building or type of building
+    placeholder: Name a public building or describe a house style. No private addresses or door numbers.
+  validations:
+    required: true
+- type: textarea
+  id: detail
+  attributes:
+    label: What makes it stand out?
+    placeholder: Tell us about the balconies, stonework, colours, shape or anything missing in the game.
+  validations:
+    required: true
+- type: textarea
+  id: reference
+  attributes:
+    label: Optional public reference
+    placeholder: A public landmark link or your own photo of a public exterior. Leave out private homes and people.
+  validations:
+    required: false

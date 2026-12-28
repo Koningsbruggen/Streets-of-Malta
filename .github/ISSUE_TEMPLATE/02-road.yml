@@ -1,0 +1,44 @@
+name: Correct a road
+description: Point out a narrow road, missing turn, bridge or roundabout.
+labels:
+- road
+body:
+- type: markdown
+  attributes:
+    value: '**This report will be public.** Use public landmarks. Leave out personal addresses, private links, faces and number
+      plates. Only upload images you can share.'
+- type: input
+  id: town
+  attributes:
+    label: Town or area
+    placeholder: For example, Rabat near the entrance to Mdina
+  validations:
+    required: true
+- type: input
+  id: landmark
+  attributes:
+    label: Nearest public landmark or junction
+    placeholder: Give a road name, a landmark or a map link to a public place.
+  validations:
+    required: true
+- type: input
+  id: route
+  attributes:
+    label: Which way were you going?
+    placeholder: For example, from Mosta towards Rabat, taking the second exit
+  validations:
+    required: false
+- type: textarea
+  id: change
+  attributes:
+    label: What should be different?
+    placeholder: Compare the road in the game with the real one. A lane count or a particular turn helps.
+  validations:
+    required: true
+- type: textarea
+  id: pictures
+  attributes:
+    label: Screenshot or short clip
+    placeholder: Drag a file here if you have one. Crop out any private details.
+  validations:
+    required: false

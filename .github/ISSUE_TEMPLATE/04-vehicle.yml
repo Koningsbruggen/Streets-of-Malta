@@ -1,0 +1,31 @@
+name: Suggest a vehicle
+description: Tell us which car, van, bus or other vehicle belongs on the streets.
+labels:
+- vehicle
+- idea
+body:
+- type: markdown
+  attributes:
+    value: '**This report will be public.** Use public landmarks. Leave out personal addresses, private links, faces and number
+      plates. Only upload images you can share.'
+- type: input
+  id: model
+  attributes:
+    label: What vehicle would you like?
+    placeholder: Make, model and approximate year, if you know them
+  validations:
+    required: true
+- type: textarea
+  id: local
+  attributes:
+    label: What makes it a good fit for Malta?
+    placeholder: Where do you see it? What details should we get right?
+  validations:
+    required: true
+- type: textarea
+  id: picture
+  attributes:
+    label: Optional reference
+    placeholder: Share a link or your own photo with number plates and faces removed.
+  validations:
+    required: false

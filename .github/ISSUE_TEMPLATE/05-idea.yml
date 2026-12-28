@@ -1,0 +1,37 @@
+name: Suggest a feature
+description: Describe an improvement to driving, exploring or playing together.
+labels:
+- idea
+body:
+- type: markdown
+  attributes:
+    value: '**This report will be public.** Use public landmarks. Leave out personal addresses, private links, faces and number
+      plates. Only upload images you can share.'
+- type: textarea
+  id: idea
+  attributes:
+    label: What would you like to do?
+    placeholder: One idea per post makes voting easier.
+  validations:
+    required: true
+- type: textarea
+  id: reason
+  attributes:
+    label: How would it improve the game?
+    placeholder: Describe a moment when you would use it.
+  validations:
+    required: true
+- type: input
+  id: platform
+  attributes:
+    label: Where would it help most?
+    placeholder: For example, on a phone in landscape mode
+  validations:
+    required: false
+- type: textarea
+  id: pictures
+  attributes:
+    label: Screenshot or short clip
+    placeholder: Drag a file here if you have one. Crop out any private details.
+  validations:
+    required: false

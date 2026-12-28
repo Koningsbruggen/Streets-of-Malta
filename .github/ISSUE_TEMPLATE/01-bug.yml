@@ -1,0 +1,57 @@
+name: Report a bug
+description: Tell us what went wrong and how to see it again.
+labels:
+- bug
+body:
+- type: markdown
+  attributes:
+    value: '**This report will be public.** Use public landmarks. Leave out personal addresses, private links, faces and number
+      plates. Only upload images you can share.'
+- type: textarea
+  id: problem
+  attributes:
+    label: What happened?
+    placeholder: Describe what you saw and what you expected instead.
+  validations:
+    required: true
+- type: textarea
+  id: steps
+  attributes:
+    label: How can we try it?
+    placeholder: Where did you start? What did you do just before it happened? If it only happened once, say so.
+  validations:
+    required: true
+- type: dropdown
+  id: device
+  attributes:
+    label: Where were you playing?
+    options:
+    - Android phone or tablet
+    - iPhone or iPad
+    - Windows
+    - Mac
+    - Linux
+    - Other or unsure
+  validations:
+    required: true
+- type: input
+  id: browser
+  attributes:
+    label: Browser and device model
+    placeholder: For example, Firefox on Windows or Safari on iPhone 15
+  validations:
+    required: false
+- type: input
+  id: version
+  attributes:
+    label: Game version, if visible
+    placeholder: For example, 0.44.4
+  validations:
+    required: false
+- type: textarea
+  id: pictures
+  attributes:
+    label: Screenshot or short clip
+    placeholder: Drag a file here if you have one. Crop out any private details.
+  validations:
+    required: false
